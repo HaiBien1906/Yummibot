@@ -1,0 +1,7 @@
+/venv
+*/merged_data.csv
+*/embeddings.pkl
+**/__pycache__/
+.env
+
+food_data.db

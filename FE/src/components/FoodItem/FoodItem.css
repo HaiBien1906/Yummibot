@@ -1,0 +1,151 @@
+.food-item {
+  width: 100%;
+  margin: auto;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  animation: fadeIn 0.6s ease;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: white;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.food-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255, 99, 71, 0.1), rgba(255, 107, 107, 0.05));
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.food-item:hover::before {
+  opacity: 1;
+}
+
+.food-item-img-container {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+}
+
+.food-item-image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.food-item:hover .food-item-image {
+  transform: scale(1.1);
+}
+
+/* Overlay gradient trên ảnh */
+.food-item-img-container::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.3), transparent);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.food-item:hover .food-item-img-container::after {
+  opacity: 1;
+}
+
+.food-item-info {
+  padding: 24px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.food-item-name {
+  margin-bottom: 12px;
+}
+
+.food-item-name p {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2c3e50;
+  line-height: 1.4;
+  margin: 0;
+  transition: color 0.3s ease;
+}
+
+.food-item:hover .food-item-name p {
+  color: tomato;
+}
+
+.food-item-desc {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.food-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(255, 99, 71, 0.2);
+}
+
+/* Animation fadeIn */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Staggered animation cho các items */
+.food-item:nth-child(1) { animation-delay: 0.05s; }
+.food-item:nth-child(2) { animation-delay: 0.1s; }
+.food-item:nth-child(3) { animation-delay: 0.15s; }
+.food-item:nth-child(4) { animation-delay: 0.2s; }
+.food-item:nth-child(5) { animation-delay: 0.25s; }
+.food-item:nth-child(6) { animation-delay: 0.3s; }
+.food-item:nth-child(7) { animation-delay: 0.35s; }
+.food-item:nth-child(8) { animation-delay: 0.4s; }
+
+@media (max-width: 768px) {
+  .food-item-image {
+    height: 220px;
+  }
+
+  .food-item-info {
+    padding: 20px;
+  }
+
+  .food-item-name p {
+    font-size: 18px;
+  }
+
+  .food-item-desc {
+    font-size: 13px;
+  }
+}

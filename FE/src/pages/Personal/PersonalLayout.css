@@ -1,0 +1,272 @@
+.personal-page {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.personal-container {
+  max-width: 1400px;
+  width: 80%;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.personal-content {
+  display: flex;
+  gap: 30px;
+}
+
+.sidebar {
+  width: 25%;
+  flex-shrink: 0;
+}
+
+.sidebar-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.sidebar-header {
+  padding: 0 0 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+}
+
+.user-name {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin: 0 auto;
+  text-align: center;
+  width: 100%;
+}
+
+.user-role {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+
+.personal-page .nav-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.personal-page .nav-button span {
+  white-space: nowrap;
+  line-height: 1.2;
+}
+
+.personal-page .nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.personal-page .nav-button svg {
+  flex-shrink: 0;
+  color: #ff6347;
+}
+
+.personal-page .nav-button:hover {
+  background: #fff5f5;
+  color: #ff6347;
+}
+
+.personal-page .nav-button:hover svg {
+  color: #ff6347;
+}
+
+.personal-page .nav-button.active {
+  background: #ff6347;
+  color: white;
+}
+
+.personal-page .nav-button.active svg {
+  color: white;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.profile-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: tomato;
+  margin-bottom: 1.5rem;
+  letter-spacing: 0.05em;
+}
+
+.profile-info {
+  background: #f9fafb;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+}
+
+.profile-row {
+  display: flex;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.profile-row:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+}
+
+.profile-label {
+  width: 8rem;
+  color: #374151;
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.profile-separator {
+  flex-shrink: 0;
+  margin: 0 1rem;
+  color: #9ca3af;
+}
+
+.profile-value {
+  flex: 1;
+  color: #111827;
+}
+
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.post-card {
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.post-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.post-author {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.author-avatar {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: linear-gradient(to bottom right, tomato, #ff8566);
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.author-info {
+  flex: 1;
+}
+
+.post-title {
+  font-weight: bold;
+  color: #111827;
+  margin: 0;
+}
+
+.post-meta {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin: 0.25rem 0 0;
+}
+
+.post-subject {
+  color: tomato;
+}
+
+.post-image-container {
+  padding: 0 1.5rem 1rem;
+}
+
+.post-image {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+.post-footer {
+  padding: 0 1.5rem 1.5rem;
+}
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.action-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: none;
+  color: #6b7280;
+  cursor: pointer;
+  transition: color 0.2s;
+  font-size: 0.875rem;
+  padding: 0;
+}
+
+.action-button:hover {
+  color: tomato;
+}
+
+.post-description {
+  color: #374151;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.description-title {
+  font-weight: 600;
+  color: tomato;
+}

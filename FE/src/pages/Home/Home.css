@@ -1,0 +1,14 @@
+/* Home.css - Page Layout */
+.home-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    overflow-x: hidden;
+    gap: 0px;
+    /* Control spacing via component margins for better modularity, or use a gap here */
+}
+
+/* Ensure sections stack nicely */
+.home-wrapper>* {
+    width: 100%;
+}
